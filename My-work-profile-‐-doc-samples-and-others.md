@@ -13,8 +13,11 @@ ServiceNow:
 
 Google Cloud Platform (GCP):
 [Quickstart: Protect and recover a VMware VM from a backup vault](https://cloud.google.com/backup-disaster-recovery/docs/quickstarts/vmware-backup-recovery-bv)
+
 [Restore a Compute Engine instance from a backup vault](https://cloud.google.com/backup-disaster-recovery/docs/cloud-console/compute/compute-instance-restore)
+
 [Backup and Disaster Recovery > Resources page](https://cloud.google.com/backup-disaster-recovery/docs/resources)
+
 [Backup and Disaster Recovery > Reference page](https://cloud.google.com/backup-disaster-recovery/docs/reference/reference)
 
 MyOracle Support MOS (whitepapers and KB articles - not publicly available) on Oracle Procurement and Oracle Federal Procurement. 
